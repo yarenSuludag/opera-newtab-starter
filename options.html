@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>LoFi New Tab — Options</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <h1>LoFi New Tab — Settings</h1>
+
+  <section>
+    <h2>Background Images</h2>
+    <p>One URL per line (prefer CC0 / royalty-free). If empty, a gradient background is used.</p>
+    <textarea id="images" rows="8" placeholder="https://..."></textarea>
+    <div class="row">
+      <label>Change interval (sec)</label>
+      <input id="interval" type="number" min="5" max="600" step="5" />
+    </div>
+  </section>
+<section>
+  <h2>Quotes (one per line)</h2>
+  <p>Matches each background by line number. If fewer quotes than images, they loop.</p>
+  <textarea id="quotes" rows="6" placeholder="The wind is rising…\nWherever you are in the world…"></textarea>
+</section>
+
+  <section>
+    <h2>Quick Links</h2>
+    <p>Comma-separated list.</p>
+    <input id="links" placeholder="https://opera.com, https://chat.openai.com, https://github.com" />
+  </section>
+
+  <section>
+    <h2>Theme</h2>
+    <label for="theme">Choose theme</label>
+    <select id="theme">
+      <option value="lofi">Lo-Fi</option>
+      <option value="sunset">Sunset</option>
+      <option value="vaporwave">Vaporwave</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>Weather</h2>
+    <div class="row">
+      <label for="city">City</label>
+      <input id="city" placeholder="e.g., Istanbul" />
+    </div>
+    <div class="row">
+      <label for="units">Units</label>
+      <select id="units">
+        <option value="metric">Celsius (°C)</option>
+        <option value="imperial">Fahrenheit (°F)</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button id="save">Save</button>
+    <span id="status"></span>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

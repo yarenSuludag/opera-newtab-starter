@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>LoFi New Tab</title>
+  <link rel="stylesheet" href="newtab.css" />
+</head>
+<body class="theme-lofi">
+  <div id="bg"></div>
+  <main id="wrap">
+    <div id="top">
+      <div id="clock">--:--</div>
+      <div id="date-box"></div>
+    </div>
+
+    <form id="search">
+      <input id="q" placeholder="Search or paste a URL…" autocomplete="off" />
+    </form>
+
+    <div id="links"></div>
+    <div id="hint"><span>⛭</span> Settings: click the extension icon → Options</div>
+  </main>
+
+  <div class="bg-overlay"></div>
+
+<script src="newtab.js"></script>
+<script src="widgets/catalog.js"></script>   <!-- KATALOGLAR -->
+<script>
+// activate one catalog at boot:
+useCatalog(GHIBLI_FILMS);
+</script>
+
+<!-- diğer widgetlar -->
+<script src="widgets/date.js"></script>
+<script src="widgets/weather.js"></script>
+<script src="widgets/todo.js"></script>
+<script src="widgets/stopwatch.js"></script>
+<script src="widgets/balloon.js"></script>
+<script src="widgets/pomodoro.js"></script>
+<script src="widgets/quotes.js"></script>
+<script src="widgets/dock.js"></script>
+
+
+
+</body>
+</html>

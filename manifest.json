@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "LoFi New Tab (Cute Ghibli)",
+  "version": "0.2.0",
+  "description": "Cute/Ghibli vibe: clock, search, quick links, To-Do, date, weather, stopwatch, and a tiny balloon pop game.",
+  "chrome_url_overrides": { "newtab": "newtab.html" },
+  "action": { "default_popup": "popup.html", "default_title": "LoFi New Tab" },
+  "options_page": "options.html",
+  "icons": { "128": "assets/icon-128.png" },
+  "permissions": ["storage"]
+}
